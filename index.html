@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stephen Rapoport | Founder, big-company operator, Chair</title>
+<meta name="description" content="Stephen Rapoport. Founder, big-company operator, Chair. Built for the bits with no playbook.">
+<style>
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/instrument-serif.woff2) format("woff2");font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/instrument-serif-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(assets/fonts/inter-tight.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--paper:#f3efe6;--ink:#121212;--blue:#2a3bff;--muted:#5d5a53;--card:#faf7f0;--line:#cfc9bb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.55 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.kicker{font:600 12px/1 "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.kicker b{color:var(--blue);font-weight:700;margin-right:10px}
+header{border-bottom:1px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:"Instrument Serif",serif;font-size:28px;text-decoration:none;letter-spacing:-.01em}
+.nav ul{display:flex;gap:32px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid var(--ink);transition:.15s}
+.btn:hover{background:var(--blue);border-color:var(--blue)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.nav .btn{padding:10px 20px}
+
+/* hero */
+.hero{padding:40px 0 80px}
+.hero h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(46px,6.3vw,92px);line-height:.96;letter-spacing:-.025em;margin:22px 0 40px;max-width:14em}
+.hero h1 em{color:var(--blue)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:start}
+.intro .name{font:400 34px/1.1 "Instrument Serif",serif;margin-bottom:18px}
+.intro p{font-size:20px;line-height:1.55;margin-bottom:18px}
+.intro p.lead{font-size:21px}
+.intro .close{font:400 30px/1.15 "Instrument Serif",serif;font-style:italic;color:var(--blue);padding-top:18px;border-top:1px solid var(--ink);margin-top:26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.photo{position:relative}
+.photo::before{content:"";position:absolute;inset:26px -22px -22px 26px;background:var(--blue)}
+.photo img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:34% 20%}
+.photo span{position:absolute;left:-14px;bottom:26px;background:var(--paper);border:1.5px solid var(--ink);padding:8px 14px;font:600 12px/1 "Inter Tight";letter-spacing:.14em;text-transform:uppercase}
+
+section{padding:104px 0}
+h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(40px,5.2vw,74px);line-height:1;letter-spacing:-.02em;margin:18px 0 0}
+h2 em{color:var(--blue)}
+.head{margin-bottom:56px}
+.head p{font-size:20px;line-height:1.55;max-width:40em;margin-top:22px}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1.5px solid var(--ink);background:var(--card)}
+.card{padding:38px 34px 40px;border-right:1.5px solid var(--ink);display:flex;flex-direction:column}
+.card:last-child{border-right:0}
+.card .n{font:400 20px/1 "Instrument Serif";color:var(--blue);margin-bottom:22px}
+.card h3{font:400 36px/1.08 "Instrument Serif";letter-spacing:-.015em;margin:0 0 22px}
+.card .sub{font:600 12px/1.2 "Inter Tight";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.card p{font-size:16.5px;margin-bottom:12px;line-height:1.45}
+.card.hl{background:var(--ink);color:var(--paper)}
+.card.hl .sub{color:#bdb8ad}.card.hl .n{color:#8f99ff}
+/* quotes */
+.quotes{background:#e8e2d3;border-block:1px solid var(--ink)}
+.q-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:48px}
+.q{background:var(--card);border:1.5px solid var(--ink);padding:34px 34px 28px;display:flex;flex-direction:column;justify-content:space-between}
+.q p{font-family:"Instrument Serif";font-size:28px;line-height:1.18}
+.q p::before{content:"\201C";color:var(--blue);font-size:1.5em;line-height:0;vertical-align:-.28em;margin-right:2px}
+.q footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.4;color:var(--muted)}
+.q footer b{display:block;color:var(--ink);font-size:16px}
+.q.a{grid-column:span 7;background:var(--ink);color:var(--paper)}
+.q.a p{font-size:40px}.q.a p::before{color:#8f99ff}
+.q.a footer{color:#bdb8ad;border-color:#4a4a4a}.q.a footer b{color:var(--paper)}
+.q.b{grid-column:span 5}
+.q.c{grid-column:span 5}
+.q.d{grid-column:span 7;background:var(--blue);color:#fff;border-color:var(--blue)}
+.q.d p::before{color:#fff}.q.d p{font-size:32px}
+.q.d footer{color:#dfe2ff;border-color:#6f7cff}.q.d footer b{color:#fff}
+
+/* contact */
+.contact{padding:0}
+.contact-grid{display:grid;grid-template-columns:.5fr 1.5fr}
+.contact img{width:100%;height:100%;min-height:520px;object-fit:cover;object-position:50% 20%}
+.contact .in{padding:96px 0 96px 72px}
+.contact .mail{display:block;font:400 clamp(30px,4.4vw,64px)/1 "Instrument Serif";letter-spacing:-.02em;margin:26px 0 34px;text-decoration:none;border-bottom:3px solid var(--blue);padding-bottom:8px;width:max-content;max-width:100%;overflow-wrap:anywhere}
+.contact .mail:hover{color:var(--blue)}
+.contact .lede{font-size:21px;max-width:28em}
+footer.site{background:var(--ink);color:var(--paper);padding:30px 0;font-size:14.5px}
+.fl{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#bdb8ad}
+.fl a{margin-left:20px}
+
+
+/* floating contact */
+.float-contact{position:fixed;right:28px;bottom:28px;z-index:50;display:inline-flex;align-items:center;gap:0;background:var(--paper);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.01em;padding:13px 22px;border-radius:999px;border:1.5px solid var(--ink);box-shadow:0 10px 28px rgba(18,18,18,.16);transition:opacity .2s ease,transform .2s ease,background .15s,border-color .15s,color .15s}
+.float-contact::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue);margin-right:9px;flex:0 0 auto}
+.float-contact:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.float-contact:hover::before{background:#fff}
+.float-contact.is-hidden{opacity:0;pointer-events:none;transform:translateY(10px)}
+@media(max-width:900px){
+ body{font-size:17px}
+ .wrap{padding:0 22px}
+ .nav ul{display:none}
+ .hero{padding:32px 0 56px}
+ .hero h1{font-size:50px;margin:20px 0 34px}
+ .hero-grid,.head,.contact-grid{grid-template-columns:1fr;gap:36px}
+ .intro p,.intro p.lead{font-size:18px}
+ .photo{margin:0 22px 22px 0}
+ section{padding:68px 0}
+ .cards{grid-template-columns:1fr}
+ .card{border-right:0;border-bottom:1.5px solid var(--ink)}
+ .card:last-child{border-bottom:0}
+ .card h3{font-size:38px}
+ .q-grid{display:block}
+ .q{margin-bottom:18px}
+ .q p,.q.a p,.q.d p{font-size:24px}
+ .contact img{min-height:0;aspect-ratio:1/1;height:auto}
+ .contact .in{padding:52px 22px 60px}
+ .fl a{margin:0 16px 0 0}
+ .float-contact{right:16px;bottom:18px;padding:10px 16px;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top">Stephen Rapoport</a>
+  <ul>
+   <li><a href="#work">How I can help</a></li>
+   <li><a href="#voices">What people say</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn" href="mailto:stephenrapoport@gmail.com">Email me</a>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div class="kicker"><b>●</b>Executive Chair &middot; Chair &middot; NED</div>
+  <h1>Founder, big-company operator, Chair. <em>Built for the bits with no playbook.</em></h1>
+  <div class="hero-grid">
+   <div class="intro">
+    <div class="name">I&rsquo;m Stephen Rapoport.</div>
+    <p class="lead">I founded Escape Tours at university (profitable from month one, thank you), sold Crashpadder to Airbnb and started Pact Coffee. I&rsquo;ve worked inside Airbnb, Unilever, where I was VP of Disruptive Innovation, and Riverford Organic Farmers. Since then I&rsquo;ve advised 34 founder-led companies, and 32 of them are now profitable and growing.</p>
+    <p>Whether a company is growing so fast it&rsquo;s starting to rattle, or has stalled and needs a way back, the board needs a plan it can actually agree on. I&rsquo;ve been an Executive Chair before and enjoyed it, and today I chair Magic AI, a connected fitness business.</p>
+    <p class="close">Candid, commercial, on the side of all shareholders, and good company. I&rsquo;m told.</p>
+    <div class="cta">
+     <a class="btn" href="mailto:stephenrapoport@gmail.com">Talk to Stephen</a>
+     <a class="btn ghost" href="#work">How I can help</a>
+    </div>
+   </div>
+   <div class="photo">
+    <img src="assets/img/stephen-side.jpg" alt="Portrait of Stephen Rapoport">
+    <span>Stephen Rapoport</span>
+   </div>
+  </div>
+ </div>
+</div>
+
+<section id="work">
+ <div class="wrap">
+  <div class="head">
+    <div class="kicker"><b>01</b></div>
+    <h2>How I can help</h2>
+    <p>I help boards and leadership teams agree a plan and deliver it, whether the company is growing faster than planned or has lost momentum. I&rsquo;ve been a founder and a chair, and I respect what each side brings.</p>
+    <p>If everything is plain sailing, I&rsquo;m always happy to connect, but I&rsquo;m probably not your guy.</p>
+  </div>
+  <div class="cards">
+   <article class="card hl">
+    <div class="n">01</div>
+    <h3>Executive Chair</h3>
+    <p>When a company needs more hands-on support for a period, I take on a more active role alongside the CEO. We agree upfront what each of us is responsible for and how long it lasts. Done well, it&rsquo;s the fastest way to get a plan working.</p>
+   </article>
+   <article class="card">
+    <div class="n">02</div>
+    <h3>Chair or Independent NED</h3>
+    <p>After a funding round, a board is full of experienced people, but they don&rsquo;t automatically work as a team. I help them get there, and I&rsquo;ll challenge investors and management alike when it&rsquo;s needed. I don&rsquo;t invest in the companies I chair or advise, so my voice stays independent and useful to every shareholder. And I keep it to three boards at a time, so each one gets proper attention.</p>
+   </article>
+   <article class="card">
+    <div class="n">03</div>
+    <h3>Adviser,<br>through&nbsp;ReFounders</h3>
+    <p>Sometimes a company needs an experienced, impartial view without adding someone to the board. Having been a founder, I understand the pressure founders are under, and as a chair I understand what boards and investors need to see. I help both sides find a plan they can back, whether it&rsquo;s about strategy, funding or how the leadership team works.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="quotes" id="voices">
+ <div class="wrap">
+  <div class="kicker"><b>02</b></div>
+  <h2>What people say</h2>
+  <div class="q-grid">
+   <figure class="q a">
+    <p>Stephen is a rare breed of a strategic thinker with the ability to execute in a pragmatic manner.</p>
+    <footer><b>Hein Pretorius</b>Non-Executive Chairman, InPost Group.</footer>
+   </figure>
+   <figure class="q b">
+    <p>&hellip;isn&rsquo;t one to sugar coat things or hide away from having the difficult conversation.</p>
+    <footer><b>Alex Somervell</b>Founder of One Third Stories. Stephen&rsquo;s client.</footer>
+   </figure>
+   <figure class="q c">
+    <p>Stephen is a detail-oriented manager who watches the marketing budget like a hawk without losing sight of the strategic objective.</p>
+    <footer><b>Nancy Phillips</b>Senior Account Manager at TimeInc (UK).</footer>
+   </figure>
+   <figure class="q d">
+    <p>Stephen is incredibly self aware and works hard to manage and motivate his team.</p>
+    <footer><b>Divinia Knowles FCMA</b>Reported to Stephen at Pact.</footer>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="contact-grid">
+  <img src="assets/img/stephen-portrait.jpg" alt="Stephen Rapoport smiling at the camera">
+  <div class="in">
+   <div class="kicker"><b>03</b>Contact</div>
+   <h2>Let&rsquo;s have <em>a conversation.</em></h2>
+   <p class="lede" style="margin-top:22px">Investor, search partner, board or founder. Email me and I&rsquo;ll usually suggest a short call.</p>
+   <a class="mail" href="mailto:stephenrapoport@gmail.com">stephenrapoport@gmail.com</a>
+   <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn" href="mailto:stephenrapoport@gmail.com">Email Stephen</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/stephenrapoport/">LinkedIn</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="site">
+ <div class="wrap fl">
+  <span>&copy; 2026 Stephen Rapoport. Boards and founders hire me through ReFounders.</span>
+  <span><a href="mailto:stephenrapoport@gmail.com">stephenrapoport@gmail.com</a><a href="https://www.linkedin.com/in/stephenrapoport/">LinkedIn</a></span>
+ </div>
+</footer>
+
+<a class="float-contact" id="float-contact" href="#contact">Get in touch</a>
+<script>
+(function(){
+  var btn=document.getElementById('float-contact');
+  var dest=document.getElementById('contact');
+  if(!btn||!dest) return;
+  if(!('IntersectionObserver' in window)) return;
+  var io=new IntersectionObserver(function(entries){
+    btn.classList.toggle('is-hidden', entries[0].isIntersecting);
+  },{threshold:0.2});
+  io.observe(dest);
+})();
+</script>
+</body>
+</html>
