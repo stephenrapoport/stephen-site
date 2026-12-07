@@ -51,9 +51,10 @@ h2 em{color:var(--blue)}
 .head p{font-size:20px;line-height:1.55;max-width:40em;margin-top:22px}
 
 /* cards */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1.5px solid var(--ink);background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1.5px solid var(--ink);background:var(--card)}
 .card{padding:38px 34px 40px;border-right:1.5px solid var(--ink);display:flex;flex-direction:column}
-.card:last-child{border-right:0}
+.card:nth-child(2n){border-right:0}
+.card:nth-child(-n+2){border-bottom:1.5px solid var(--ink)}
 .card .n{font:400 20px/1 "Instrument Serif";color:var(--blue);margin-bottom:22px}
 .card h3{font:400 36px/1.08 "Instrument Serif";letter-spacing:-.015em;margin:0 0 22px}
 .card .sub{font:600 12px/1.2 "Inter Tight";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
@@ -109,6 +110,7 @@ footer.site{background:var(--ink);color:var(--paper);padding:30px 0;font-size:14
  .cards{grid-template-columns:1fr}
  .card{border-right:0;border-bottom:1.5px solid var(--ink)}
  .card:last-child{border-bottom:0}
+ .card:nth-child(-n+2){border-bottom:1.5px solid var(--ink)}
  .card h3{font-size:38px}
  .q-grid{display:block}
  .q{margin-bottom:18px}
@@ -181,6 +183,11 @@ footer.site{background:var(--ink);color:var(--paper);padding:30px 0;font-size:14
     <div class="n">03</div>
     <h3>Adviser,<br>through&nbsp;ReFounders</h3>
     <p>Sometimes a company needs an experienced, impartial view without adding someone to the board. Having been a founder, I understand the pressure founders are under, and as a chair I understand what boards and investors need to see. I help both sides find a plan they can back, whether it&rsquo;s about strategy, funding or how the leadership team works.</p>
+   </article>
+   <article class="card hl">
+    <div class="n">04</div>
+    <h3>Coaching and mentoring</h3>
+    <p>Running a company can be lonely. The team wants answers, the investors want a plan, and sometimes you just need to think out loud with someone who&rsquo;s been there with no skin in the game. One-off 90&#8209;minute sessions, or a block of six for bigger stuff. <a href="mailto:stephenrapoport@gmail.com" style="color:inherit">Drop me an email.</a></p>
    </article>
   </div>
  </div>
